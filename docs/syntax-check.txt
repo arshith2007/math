@@ -1,0 +1,9 @@
+JavaScript syntax check: PASS
+Checked files:
+db/indexeddb.js
+js/app.js
+js/core/matrix.js
+js/modules/pixel-tools.js
+js/workers/image-worker.js
+js/workers/worker-client.js
+service-worker.js
